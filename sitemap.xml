@@ -29,4 +29,28 @@
     <image:image><image:loc>https://orireshtik.co.il/photos/ori-reshtik-speaking-2014.jpg</image:loc></image:image>
     <image:image><image:loc>https://orireshtik.co.il/photos/ori-reshtik-stage-2014.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://orireshtik.co.il/articles/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://orireshtik.co.il/articles/royalty-agreements/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://orireshtik.co.il/articles/mutual-aid-fund/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://orireshtik.co.il/articles/leaving-well/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://orireshtik.co.il/articles/translating-the-system/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://orireshtik.co.il/articles/crisis-triage/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
 </urlset>
